@@ -39,6 +39,34 @@ Release/
 .mtbLaunchConfigs/
 makefile.init
 
+# Track the regenerated MTB metadata for this application and its multicore
+# subprojects so customers can import and program from MTB without first
+# regenerating launch files.
+!/.settings/
+!/.settings/**
+!/.cproject
+!/.project
+!/.mtbLaunchConfigs/
+!/.mtbLaunchConfigs/**
+!/proj_cm33_s/.settings/
+!/proj_cm33_s/.settings/**
+!/proj_cm33_s/.cproject
+!/proj_cm33_s/.project
+!/proj_cm33_s/.mtbLaunchConfigs/
+!/proj_cm33_s/.mtbLaunchConfigs/**
+!/proj_cm33_ns/.settings/
+!/proj_cm33_ns/.settings/**
+!/proj_cm33_ns/.cproject
+!/proj_cm33_ns/.project
+!/proj_cm33_ns/.mtbLaunchConfigs/
+!/proj_cm33_ns/.mtbLaunchConfigs/**
+!/proj_cm55/.settings/
+!/proj_cm55/.settings/**
+!/proj_cm55/.cproject
+!/proj_cm55/.project
+!/proj_cm55/.mtbLaunchConfigs/
+!/proj_cm55/.mtbLaunchConfigs/**
+
 # Visual Studio Code
 openocd.tcl
 .vscode/

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<launchConfiguration type="org.eclipse.ui.externaltools.ProgramLaunchConfigurationType">
+<stringAttribute key="bad_container_name" value="${cy_prj_path:8f8ca3c0-1dad-4cbc-a973-31ec097fc329}\.mtbLaunchConfigs"/>
+<stringAttribute key="org.eclipse.debug.core.ATTR_REFRESH_SCOPE" value="${project}"/>
+<mapAttribute key="org.eclipse.debug.core.environmentVariables">
+<mapEntry key="PATH" value="${cy_tools_path:modus-shell}/bin:${env_var:PATH}"/>
+</mapAttribute>
+<stringAttribute key="org.eclipse.ui.externaltools.ATTR_LAUNCH_CONFIGURATION_BUILD_SCOPE" value="${none}"/>
+<stringAttribute key="org.eclipse.ui.externaltools.ATTR_LOCATION" value="${cy_tools_path:CY_TOOL_mtb-programmer_EXE}"/>
+<stringAttribute key="org.eclipse.ui.externaltools.ATTR_TOOL_ARGUMENTS" value="--serial &quot;&quot; --hexfile ${cy_prj_path:8f8ca3c0-1dad-4cbc-a973-31ec097fc329}/../build/app_combined.hex --mpn PSE833GOS2DBZC4A --debug-cert=&quot;${cy_prj_path:8f8ca3c0-1dad-4cbc-a973-31ec097fc329}/../packets/debug_token.bin&quot; --qspi-flm &quot;${cy_prj_path:8f8ca3c0-1dad-4cbc-a973-31ec097fc329}/../bsps/TARGET_APP_KIT_PSE84_EVAL_EPC2/config/GeneratedSource/PSE84_SMIF.FLM&quot;"/>
+<stringAttribute key="org.eclipse.ui.externaltools.ATTR_WORKING_DIRECTORY" value="${cy_prj_path:8f8ca3c0-1dad-4cbc-a973-31ec097fc329}"/>
+<listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_PATHS">
+<listEntry value="/PSOC_Edge_USB_Device_Audio_Playback_Add_CDC"/>
+</listAttribute>
+<listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_TYPES">
+<listEntry value="4"/>
+</listAttribute>
+</launchConfiguration>
