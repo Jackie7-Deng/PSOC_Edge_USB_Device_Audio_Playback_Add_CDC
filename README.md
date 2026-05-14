@@ -109,6 +109,12 @@ Use Audacity or another host audio tool:
 - only `GCC_ARM` is part of the public validation path
 - this repository is prepared for ModusToolbox 3.7 and the E84 evaluation kit flow above
 
+## Documentation
+
+- **[ARCHITECTURE.md](ARCHITECTURE.md)** — USB composite device architecture, interface breakdown, how to verify the 6-interface count, and comparison to the official 4-interface version.
+- **[VERIFICATION.md](VERIFICATION.md)** — Complete step-by-step validation checklist: build, flash, runtime logs, Windows enumeration, audio/HID/CDC functional tests, and troubleshooting.
+- **[WHAT_YOU_CAN_DO.md](WHAT_YOU_CAN_DO.md)** — What you can and cannot modify without emUSB source code. Recommendations for extending audio, CDC, HID, or application logic.
+
 ## Licensing
 
 Application source files in this repository follow the project licensing already provided in the repository root. The vendored emUSB binary package is redistributed here only as the minimal binary/interface payload required by this application. See `LICENSE` and `third_party/emusb-device/README.md` before reusing that payload outside this repository.
